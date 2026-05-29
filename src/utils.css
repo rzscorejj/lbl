@@ -1,0 +1,121 @@
+/* utils.css - utilities to replace Tailwind classes */
+
+/* Flex utilities */
+.flex { display: flex; }
+.inline-flex { display: inline-flex; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.justify-start { justify-content: flex-start; }
+.justify-end { justify-content: flex-end; }
+
+/* Gap utilities */
+.gap-1 { gap: 0.25rem; }
+.gap-2 { gap: 0.5rem; }
+.gap-2\.5 { gap: 0.625rem; }
+.gap-3 { gap: 0.75rem; }
+.gap-3\.5 { gap: 0.875rem; }
+.gap-4 { gap: 1rem; }
+
+/* Padding utilities */
+.p-1 { padding: 0.25rem; }
+.p-2 { padding: 0.5rem; }
+.p-3 { padding: 0.75rem; }
+.p-4 { padding: 1rem; }
+.px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+.px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+.py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+.py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+.py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+
+/* Text utilities */
+.text-xs { font-size: 0.75rem; }
+.text-sm { font-size: 0.875rem; }
+.text-base { font-size: 1rem; }
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+.text-white { color: #fff; }
+.text-primary { color: var(--color-primary); }
+.text-slate-400 { color: #a0aec0; }
+.text-slate-500 { color: #718096; }
+.text-primary-light { color: var(--color-primary-light); }
+.text-accent-teal { color: var(--color-accent-teal); }
+
+/* Background utilities */
+.bg-primary { background-color: var(--color-primary); }
+.bg-primary-hover { background-color: var(--color-primary-hover); }
+.bg-primary-light { background-color: var(--color-primary-light); }
+.bg-accent-teal { background-color: var(--color-accent-teal); }
+.bg-slate-400 { background-color: #a0aec0; }
+.bg-white { background-color: #fff; }
+.bg-\[#060c13\]/70 { background-color: rgba(6,12,19,0.7); }
+.bg-\[#070e17\]/90 { background-color: rgba(7,14,23,0.9); }
+
+/* Gradient utilities (simple) */
+.bg-gradient-to-tr {
+  background-image: linear-gradient(to top right, var(--color-primary), var(--color-accent-teal));
+}
+.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--color-primary), var(--color-primary-hover));
+}
+
+/* Rounded utilities */
+.rounded-xl { border-radius: 0.75rem; }
+.rounded-full { border-radius: 9999px; }
+.rounded-none { border-radius: 0; }
+
+/* Shadow utilities */
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+}
+.shadow-cyan-500\/20 { box-shadow: 0 0 8px rgba(0,188,255,0.2); }
+
+/* Border utilities */
+.border { border-width: 1px; border-style: solid; }
+.border-primary\/10 { border-color: rgba(0,180,216,0.1); }
+.border-primary\/25 { border-color: rgba(0,180,216,0.25); }
+
+/* Opacity utilities */
+.bg-white\/02 { background-color: rgba(255,255,255,0.02); }
+.bg-white\/03 { background-color: rgba(255,255,255,0.03); }
+.bg-white\/05 { background-color: rgba(255,255,255,0.05); }
+
+/* Misc utilities */
+.cursor-pointer { cursor: pointer; }
+.transition-colors { transition: color 0.2s; }
+.transition-all { transition: all 0.2s; }
+.hover\:scale-105:hover { transform: scale(1.05); }
+.hover\:text-white:hover { color: #fff; }
+.hover\:bg-white\/03:hover { background-color: rgba(255,255,255,0.03); }
+
+/* Additional utilities to replace Tailwind classes */
+.min-h-screen { min-height: 100vh; }
+.bg-bg-dark { background-color: var(--color-bg-dark); }
+.text-slate-100 { color: #f8f9fa; }
+.flex-col { flex-direction: column; }
+.flex-1 { flex: 1 1 0%; }
+.w-full { width: 100%; }
+.max-w-7xl { max-width: 80rem; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+.py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+.pt-16 { padding-top: 4rem; }
+.pb-20 { padding-bottom: 5rem; }
+.pb-6 { padding-bottom: 1.5rem; }
+.duration-300 { transition-duration: 300ms; }
+/* Responsive utilities (media queries) */
+@media (min-width: 768px) {
+  .md\\:pl-64 { padding-left: 16rem; }
+  .md\\:px-8 { padding-left: 2rem; padding-right: 2rem; }
+  .md\\:py-8 { padding-top: 2rem; padding-bottom: 2rem; }
+}
+
+.cursor-pointer { cursor: pointer; }
+.transition-colors { transition: color 0.2s; }
+.transition-all { transition: all 0.2s; }
+.hover\:scale-105:hover { transform: scale(1.05); }
+.hover\:text-white:hover { color: #fff; }
+.hover\:bg-white\/03:hover { background-color: rgba(255,255,255,0.03); }

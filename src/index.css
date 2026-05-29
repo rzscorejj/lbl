@@ -1,0 +1,88 @@
+/* index.css - Design Premium para LBL Piscinas */
+@import "./utils.css";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-title: 'Outfit', sans-serif;
+
+  --color-primary: #00b4d8;
+  --color-primary-hover: #0077b6;
+  --color-primary-light: #90e0ef;
+
+  --color-accent-teal: #06d6a0;
+  --color-accent-blue: #0077b6;
+
+  --color-status-liberada: #06d6a0;
+  --color-status-atencao: #ffb703;
+  --color-status-interditada: #ef233c;
+
+  --color-bg-dark: #060c13;
+  --color-bg-deep: #0a1424;
+  --color-bg-surface: rgba(16, 28, 48, 0.45);
+  --color-bg-surface-solid: #0d1b2a;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-bg-dark);
+    color: #f8f9fa;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(circle at 10% 20%, rgba(0, 180, 216, 0.08) 0%, transparent 40%),
+      radial-gradient(circle at 90% 80%, rgba(6, 214, 160, 0.05) 0%, transparent 45%);
+    background-attachment: fixed;
+  }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: var(--color-bg-dark); }
+  ::-webkit-scrollbar-thumb { background: rgba(0, 180, 216, 0.2); border-radius: 9999px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--color-primary); }
+}
+
+/* Glassmorphism panel */
+.glass-panel {
+  background: var(--color-bg-surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 180, 216, 0.12);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px -10px rgba(0,0,0,0.5);
+  transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+.glass-panel-hover:hover {
+  border-color: rgba(0,180,216,0.3);
+  box-shadow: 0 10px 25px -5px rgba(0,180,216,0.08), 0 20px 30px -10px rgba(0,0,0,0.6);
+  transform: translateY(-2px);
+}
+
+/* Wave animation */
+@keyframes wave {
+  0% { transform: translateX(0) scaleY(1); }
+  50% { transform: translateX(-25%) scaleY(0.85); }
+  100% { transform: translateX(-50%) scaleY(1); }
+}
+.wave-bg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 200%;
+  height: 80px;
+  background: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1200 120' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><path d='M0,60 C150,100 350,20 500,60 C650,100 850,20 1000,60 C1150,100 1300,60 1450,60 L1450,120 L0,120 Z' fill='%2300b4d8' opacity='0.2'/></svg>") repeat-x;
+  animation: wave 12s linear infinite;
+  transform-origin: bottom;
+}
+
+/* Print styles */
+@media print {
+  body { background: #fff !important; color: #000 !important; }
+  .no-print, .no-print-backdrop { display: none !important; }
+  .print-report-container {
+    display: block !important;
+    background: #fff !important;
+    color: #000 !important;
+    padding: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}
